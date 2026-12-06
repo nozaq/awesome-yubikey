@@ -33,6 +33,7 @@ List of tools to use with Yubikey.
 
 - [age-plugin-yubikey](https://github.com/str4d/age-plugin-yubikey) - YubiKey plugin for age, allowing files to be encrypted to age identities stored on a YubiKey.
 - [awsu](https://github.com/kreuzwerker/awsu) - Enhanced account switching for AWS, supports Yubikey as MFA source.
+- [FobHelm](https://github.com/Skorchin-NET/net.skorchin.ykmanager) - Open-source Android app for managing a YubiKey over USB or NFC: OATH codes, FIDO2 passkeys, PIV certificates, OTP slots, OpenPGP and device settings.
 - [piv-agent](https://github.com/smlx/piv-agent) - An SSH and age agent backed by PIV hardware tokens such as the YubiKey.
 - [Purse](https://github.com/drduh/Purse) - GPG asymmetric (YubiKey) password manager
 - [putty-cac](https://github.com/NoMoreFood/putty-cac) - Windows SSH client based on PuTTY with support for smart cards, certificates and FIDO keys.
