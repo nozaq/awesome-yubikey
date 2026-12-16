@@ -37,6 +37,7 @@ List of tools to use with Yubikey.
 - [Purse](https://github.com/drduh/Purse) - GPG asymmetric (YubiKey) password manager
 - [putty-cac](https://github.com/NoMoreFood/putty-cac) - Windows SSH client based on PuTTY with support for smart cards, certificates and FIDO keys.
 - [rage](https://github.com/str4d/rage) - A simple, secure and modern encryption tool with small explicit keys, no config options, and UNIX-style composability.
+- [sopsy](https://github.com/kigster/sopsy) - Keep team secrets in Git with SOPS and age, with private keys on a YubiKey (via age-plugin-yubikey) or in the macOS Secure Enclave.
 - [WinCryptSSHAgent](https://github.com/buptczq/WinCryptSSHAgent) - SSH agent for Windows that authenticates with a YubiKey via CryptoAPI, no extra smart card driver required.
 - [yubikey-agent](https://github.com/FiloSottile/yubikey-agent) - yubikey-agent is a seamless ssh-agent for YubiKeys.
 - [yubikey-full-disk-encryption](https://github.com/agherzan/yubikey-full-disk-encryption) - Use the YubiKey HMAC-SHA1 Challenge-Response mode to unlock a LUKS partition.
